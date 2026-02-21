@@ -1,0 +1,28 @@
+[2025-10-13 02:38:26] [INFO] Verifying critical dependencies...
+[2025-10-13 02:38:26] [ERROR] ✗ Missing: passlib
+[2025-10-13 02:38:26] [SUCCESS] ✓ Found: bcrypt
+[2025-10-13 02:38:27] [SUCCESS] ✓ Found: kivymd
+[2025-10-13 02:38:27] [SUCCESS] ✓ Found: kivy
+[2025-10-13 02:38:27] [ERROR] Critical dependencies missing: passlib
+[2025-10-13 02:38:27] [INFO] ======================================================================
+[2025-10-13 02:38:27] [INFO] AstraFin Dependency Installation Starting...
+[2025-10-13 02:38:27] [INFO] Detected environment: conda
+[2025-10-13 02:38:27] [INFO] ======================================================================
+[2025-10-13 02:38:27] [WARNING] Package passlib not found. Installing...
+[2025-10-13 02:38:27] [INFO] Installing passlib==1.7.4 with conda...
+[2025-10-13 02:38:27] [ERROR] ✗ Exception during conda install: [WinError 2] The system cannot find the file specified
+[2025-10-13 02:38:27] [INFO] Installing passlib==1.7.4 with pip...
+[2025-10-13 02:38:31] [SUCCESS] ✓ Successfully installed passlib
+[2025-10-13 02:38:31] [INFO] ✓ bcrypt already installed
+[2025-10-13 02:38:31] [INFO] ✓ matplotlib already installed
+[2025-10-13 02:38:31] [INFO] ✓ numpy already installed
+[2025-10-13 02:38:31] [INFO] ✓ kivymd already installed
+[2025-10-13 02:38:31] [INFO] ✓ kivy already installed
+[2025-10-13 02:38:31] [INFO] ======================================================================
+[2025-10-13 02:38:31] [SUCCESS] ✓ All dependencies installed successfully!
+[2025-10-13 02:38:31] [INFO] Verifying critical dependencies...
+[2025-10-13 02:38:31] [SUCCESS] ✓ Found: passlib
+[2025-10-13 02:38:31] [SUCCESS] ✓ Found: bcrypt
+[2025-10-13 02:38:31] [SUCCESS] ✓ Found: kivymd
+[2025-10-13 02:38:31] [SUCCESS] ✓ Found: kivy
+[2025-10-13 02:38:31] [SUCCESS] ✓ All critical dependencies verified!
